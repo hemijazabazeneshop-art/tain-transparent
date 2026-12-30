@@ -1,0 +1,519 @@
+{
+ "source": "Tain restoran jelovnik veci 2026 Radni fajl SRB FINAL PRINT.pdf",
+ "currency": "RSD",
+ "categories": [
+  {
+   "slug": "dorucak",
+   "name": "Doručak",
+   "items": [
+    {
+     "name": "Popara sa slaninom i kajmakom",
+     "desc": "Starinski domaći hleb, potopljen u mleko i obogaćen hrskavom slaninom i punomasnim kajmakom, zapečen u rerni do zlatne korice.",
+     "price": 688
+    },
+    {
+     "name": "Poširana jaja na tainu sa kajmakovim holandezom",
+     "desc": "Hrskavo tostiran tradicionalni Tain hleb, poširana jaja kremastog žumanca i nežni holandez obogaćen domaćim kajmakom i pršutom.",
+     "price": 788
+    },
+    {
+     "name": "Domaći uštipci (slani / slatki)",
+     "desc": "Tradicionalno pripremljeni, vazdušasti i zlatno prženi, po starinskom receptu. Posluženi topli, uz domaći kajmak i ajvar / domaći džem od šljiva i nutelu.",
+     "price": null,
+     "variants": [
+      {
+       "label": "slani",
+       "price": 688
+      },
+      {
+       "label": "slatki",
+       "price": 568
+      }
+     ]
+    },
+    {
+     "name": "Cicvara",
+     "desc": "Po tradicionalnom receptu, kuvana polako i strpljivo, sa bogatim domaćim kajmakom i sirom.",
+     "price": 648
+    },
+    {
+     "name": "Punjene prženice",
+     "desc": "Zlatno pržene kriške hleba punjene kremastim mileramom, kačkavaljem i domaćom barenom šunkom.",
+     "price": 648
+    },
+    {
+     "name": "Srpski zavitak",
+     "desc": "Pita hleb punjen sočnim mesom sa roštilja, hrskavom slaninom, svežom salatom i paradajzom, obogaćen kačkavaljem i kremastim dresingom na bazi jogurta. Poslužen uz hrskavi pomfrit od batata.",
+     "price": 978
+    },
+    {
+     "name": "Sendvič",
+     "desc": "Topli sendvič sa namazom od pečene paprike, kajmaka i belog luka, pršutom, paradajzom, dimljenim srpskim sirom i svežom salatom. Poslužen uz pomfrit i sos po izboru šefa kuhinje.",
+     "price": 928
+    },
+    {
+     "name": "Posni sendvič",
+     "desc": "Sendvič punjen svežom ajsberg salatom, paradajzom, crvenim lukom, tunjevinom i domaćim dresingom od ajvara.",
+     "price": 788
+    },
+    {
+     "name": "Srpski omlet",
+     "desc": "Sočan omlet od jaja sa domaćim ajvarom i komadićima roštiljske kobasice, pripremljen u duhu tradicionalnog doručka.",
+     "price": 738
+    },
+    {
+     "name": "Doručak za dvoje",
+     "desc": "4 jaja, punjene prženice, roštiljska kobasica, pečena slanina, urnebes, kajmak, sezonska salata, pomfrit.",
+     "price": 1478
+    },
+    {
+     "name": "Jaja po izboru",
+     "desc": "Sveže pripremljena jaja-omlet, kajgana i jaja na oko. Jednostavan klasik domaćeg doručka.",
+     "price": 348
+    }
+   ],
+   "addons": [
+    "Hrskava slanina 50 g",
+    "Pršuta svinjska 50 g",
+    "Pršuta goveđa 50 g",
+    "Domaća sremska kobasica 50 g",
+    "Kulen 50 g",
+    "Domaća barena šunka 50 g",
+    "Povrće (paprika, luk, tikvica, paradajz, pečurke) 50 g",
+    "Kačkavalj 50 g",
+    "Kajmak 50 g",
+    "Ajvar 50 g",
+    "Urnebes 50 g"
+   ]
+  },
+  {
+   "slug": "hladna-predjela",
+   "name": "Hladna predjela",
+   "items": [
+    {
+     "name": "Tain sa domaćim namazima",
+     "desc": "Tradicionalni Tain hleb poslužen uz bogatu paštetu od domaćih čvaraka, kremasti kajmak, pikantni urnebes i domaći namaz od paprike.",
+     "price": 878
+    },
+    {
+     "name": "Daska za dvoje – ukusi stare Srbije",
+     "desc": "Tain sa žara, kajmak, pečena belolučana paprika, turšija, uštipci, čvarci, urnebes, svinjska pršuta, suvi vrat, domaća sremska kobasica, domaći zreli sir.",
+     "price": 1788
+    },
+    {
+     "name": "Beli mrs",
+     "desc": "Izbor domaćih sireva koji spaja dimljeni sir, mladi sir, sjenički sir i grilovan rtanjski sir, uz kremastu papriku u pavlaci.",
+     "price": 1618
+    },
+    {
+     "name": "Srpski zalogaj",
+     "desc": "Hrskavi Tain hleb sa kremastim kajmakom, belolučenom pečenom paprikom i tanko sečenom pršutom, upotpunjen pečenom golicom za dodatnu hrskavost.",
+     "price": 718
+    },
+    {
+     "name": "Jocin mrs",
+     "desc": "Joca je uz beli mrs uvek dodavao još ponešto. Tako je to dobro spojio da je zaslužio svoje mesto u našem jelovniku.",
+     "price": 2428
+    }
+   ]
+  },
+  {
+   "slug": "topla-predjela",
+   "name": "Topla predjela",
+   "items": [
+    {
+     "name": "Kraljevska bukovača poslužena uz kremasti kajmak",
+     "desc": "Grilovana do savršene sočnosti, završena na puteru i poslužena uz kremasti domaći kajmak. Jednostavna kombinacija vrhunskih sastojaka, sa bogatim i punim ukusom.",
+     "price": 928
+    },
+    {
+     "name": "Pohovana punjena paprika poslužena uz domaći kiseli sos",
+     "desc": "Pečena paprika punjena kremastim sirom, obavijena hrskavom zlatnom koricom i pržena do savršenstva.",
+     "price": 748
+    },
+    {
+     "name": "Koštana srž / kraljevski puter",
+     "desc": "Pečena koštana srž, kremasta i bogata, poslužena uz hrskavi Tain hleb i malu salatu od svežeg mikrobilja. Intenzivan, raskošan ukus za ljubitelje tradicionalnih mesnih specijaliteta.",
+     "price": 898
+    },
+    {
+     "name": "Grilovani rtanjski sir sa prženim belim lukom",
+     "desc": "Aromatičan rtanjski sir grilovan do zlatne korice, poslužen uz polako konfitirani beli luk, čija nežna slatkoća i kremasta tekstura zaokružuju karakterističan ukus sira.",
+     "price": 728
+    }
+   ]
+  },
+  {
+   "slug": "obrok-salate",
+   "name": "Obrok salate",
+   "items": [
+    {
+     "name": "Manastirska salata",
+     "desc": "Bogata salata od kuvane pšenice i belog pasulja, sa svežim prazilukom, sočnim filetom smuđa i mariniranim pečurkama.",
+     "price": 1188
+    },
+    {
+     "name": "Šumadijska salata sa biftekom",
+     "desc": "Sočne kriške grilovanog bifteka na posteljici od svežih salata, uz pečenu papriku, mladi sir, paradajz i crveni luk. Salata je upotpunjena pečenom golicom i aromatičnim dresingom od ajvara i jabukovog sirćeta. Tradicionalni ukusi Šumadije u savremenom izdanju.",
+     "price": 1418
+    },
+    {
+     "name": "Zlatiborska salata sa ćuretinom",
+     "desc": "Grilovani ćureći file, mladi sir i pečena paprika na posteljici od svežih salata, uz domaći ajvar i hrskave čvarke.",
+     "price": 1298
+    }
+   ]
+  },
+  {
+   "slug": "corbe-i-supe",
+   "name": "Čorbe i supe",
+   "items": [
+    {
+     "name": "Teleća krem čorba",
+     "desc": "Nežna i bogata čorba od pažljivo kuvanog telećeg mesa i povrća, kremaste teksture i punog ukusa.",
+     "price": 538
+    },
+    {
+     "name": "Majkina domaća supa",
+     "desc": "Bistra, mirisna supa od pažljivo kuvanog mesa i korenjastog povrća, pripremljena po receptu naših baka. U zavisnosti od dana, služi se pileća ili juneća supa, uz domaće rezance.",
+     "price": 478
+    },
+    {
+     "name": "Potaž dana",
+     "desc": "Kremasta supa od pažljivo odabranog sezonskog povrća, pripremljena sveža svakog dana. Nežan, topao i ukusan početak obroka, uz povrće i dodatke koje bira naš kuvar.",
+     "price": 528
+    }
+   ]
+  },
+  {
+   "slug": "domaca-testenina",
+   "name": "Domaća testenina",
+   "items": [
+    {
+     "name": "Rezanci sa sirom i slaninom",
+     "desc": "Domaća testenina pripremljena od svežih jaja i brašna, servirana sa kremastim mladim sirom i hrskavo prženom slaninom.",
+     "price": 848
+    },
+    {
+     "name": "Klepe pod sačem",
+     "desc": "Ručno oblikovane domaće klepe, punjene sočnim mesom i zapečene ispod sača do savršene zlatne korice.",
+     "price": 898
+    },
+    {
+     "name": "Domaće taljatele sa biftekom",
+     "desc": "Domaće taljatele sa biftekom sa grila, pečurkama, parmezanom i svežom rukolom.",
+     "price": 1478
+    },
+    {
+     "name": "Domaće taljatele sa lososom",
+     "desc": "Domaće taljatele sa svežim lososom, tikvicom i sušenim paradajzom u kremastom sosu.",
+     "price": 1488
+    }
+   ]
+  },
+  {
+   "slug": "glavna-jela",
+   "name": "Glavna jela",
+   "items": [
+    {
+     "name": "Punjeni pileći file u sosu od pečuraka",
+     "desc": "Punjeni pileći file, preliven sosom od pečuraka, poslužen uz grilovano povrće. Lagano i ukusno jelo u duhu savremene domaće kuhinje.",
+     "price": 1448
+    },
+    {
+     "name": "Marinirani ćureći file",
+     "desc": "Ćureći file, marinirano u začinima i grilovan do zlatne korice, poslužen sa pekarskim krompirom i kačamakom sa domaćim sirom.",
+     "price": 1478
+    },
+    {
+     "name": "Pohovani pileći štapići sa pomfritom",
+     "desc": "Sveže pohovani pileći štapići sa pomfritom i tartar sosom.",
+     "price": 1588
+    },
+    {
+     "name": "Karađorđeva šnicla",
+     "desc": "Karađorđeva šnicla od svinjskog karea, punjena zrelim kajmakom, poslužena uz domaći tartar sos i hrskavi pomfrit.",
+     "price": 1528
+    },
+    {
+     "name": "Svinjski vrat uz pekarski krompir",
+     "desc": "Sočan svinjski vrat, grilovan do zlatne korice i punog ukusa, poslužen uz pekarski krompir i osvežavajuću salatu od kupusa.",
+     "price": 1448
+    },
+    {
+     "name": "Hrskave loptice od dimljene butkice",
+     "desc": "Sporo pečena dimljena butkica, zapečena do hrskave, zlatne korice i poslužena na pire krompiru.",
+     "price": 1478
+    },
+    {
+     "name": "Dimljena butkica sa pekarskim krompirom",
+     "desc": "Sočna dimljena butkica, zapečena u rerni sa pekarskim krompirom i kremastim sosom od kajmaka i rena.",
+     "price": 1578
+    }
+   ]
+  },
+  {
+   "slug": "gotova-jela",
+   "name": "Gotova jela",
+   "items": [
+    {
+     "name": "Čorbast pasulj",
+     "desc": "",
+     "price": 548,
+     "variants": [
+      {
+       "label": "sa slaninom",
+       "price": 798
+      },
+      {
+       "label": "sa kobasicom",
+       "price": 928
+      }
+     ]
+    },
+    {
+     "name": "Juneći gulaš",
+     "desc": "Juneći gulaš poslužen na kremastom pire krompiru.",
+     "price": 1288
+    },
+    {
+     "name": "Ćufte u paradajz sosu",
+     "desc": "Ćufte poslužene na kremastom pire krompiru.",
+     "price": 1188
+    }
+   ]
+  },
+  {
+   "slug": "jela-sa-rostilja",
+   "name": "Jela sa roštilja",
+   "items": [
+    {
+     "name": "Dimljena vešalica sa kajmakom",
+     "desc": "Dimljena svinjska vešalica sa domaćim mladim kajmakom, poslužena uz hrskavi pomfrit.",
+     "price": 1658
+    },
+    {
+     "name": "Juneći ćevapi na sočnoj banjalučkoj lepinji",
+     "desc": "Sočni juneći ćevapi sa žara, posluženi u toploj, mirisnoj banjalučkoj lepinji, uz tradicionalne priloge.",
+     "price": 1328
+    },
+    {
+     "name": "Gurmanska pljeskavica",
+     "desc": "Na domaćem somunu, sa krompirom u kajmaku.",
+     "price": 1478
+    },
+    {
+     "name": "Pljeskavica 300 g",
+     "desc": "Sočna pljeskavica od domaćeg junećeg mesa, servirana na domaćoj lepinji sa grila, uz hrskavi pomfrit.",
+     "price": 1378
+    },
+    {
+     "name": "Roštiljska kobasica",
+     "desc": "Roštiljska kobasica pečena na grilu i poslužena uz hrskavi pomfrit i senf.",
+     "price": 1238
+    },
+    {
+     "name": "Slanina sa grila",
+     "desc": "Hrskava slanina sa grila poslužena uz pomfrit.",
+     "price": 1088
+    },
+    {
+     "name": "Leskovački uštipci sa batat pomfritom",
+     "desc": "Sočni i pikantni uštipci sa žara, pripremljeni u leskovačkom stilu, posluženi uz hrskavi pomfrit od batata i domaći namaz od kajmaka i ajvara.",
+     "price": 1438
+    },
+    {
+     "name": "Mešano meso za dvoje",
+     "desc": "Bogata plata sa belim mesom, roštiljskom kobasicom, kobasicom sa sirom, sočnim svinjskim vratom, slaninom sa grila, sočnom pljeskavicom, ćevapima i domaćim mesnim uštipcima. Poslužena na pomfritu.",
+     "price": 3448
+    }
+   ]
+  },
+  {
+   "slug": "specijaliteti",
+   "name": "Specijaliteti",
+   "items": [
+    {
+     "name": "Biftek",
+     "desc": "Sočan biftek pečen po želji gosta, poslužen uz grilovano povrće.",
+     "price": 3338
+    },
+    {
+     "name": "Juneća kolenica na kremastim širokim rezancima",
+     "desc": "Sporo kuvana juneća kolenica, mekana i sočna, poslužena na domaćim širokim rezancima u kremastom sosu.",
+     "price": 2878
+    },
+    {
+     "name": "Rolovani teleći pauflek na pire krompiru",
+     "desc": "Sočan teleći pauflek, pažljivo rolovan i pečen do zlatne korice, poslužen na kremastom pire krompiru.",
+     "price": 2488
+    },
+    {
+     "name": "Kalpak pljeskavica za dve osobe",
+     "desc": "Sočna pljeskavica od junećeg mesa, punjena kremastim kajmakom, hrskavom slaninom i aromatičnim dresingom od ajvara, obučena u testo.",
+     "price": 3288
+    },
+    {
+     "name": "Praseće bajadere",
+     "desc": "Hrskave bajadere od svinjetine poslužene uz krompir po izboru.",
+     "price": 2088
+    }
+   ]
+  },
+  {
+   "slug": "ribilji-specijaliteti",
+   "name": "Riblji specijaliteti",
+   "items": [
+    {
+     "name": "Smuđ na naš način",
+     "desc": "Sočan filet smuđa, pečen do zlatne korice, poslužen uz kremasti pire od šargarepe sa lešnikom i aromatičan prilog od belog pasulja.",
+     "price": 2188
+    },
+    {
+     "name": "Grilovani filet lososa",
+     "desc": "Sveži filet lososa poslužen uz grilovano povrće.",
+     "price": 2528
+    },
+    {
+     "name": "Dimljeni kotleti šarana",
+     "desc": "Pažljivo dimljeni kotleti šarana, sočni i aromatični, sa prepoznatljivim ukusom dima.",
+     "price": 1948
+    }
+   ]
+  },
+  {
+   "slug": "sveze-salate",
+   "name": "Sveže salate",
+   "items": [
+    {
+     "name": "Strugana salata od kupusa",
+     "desc": "",
+     "price": 378
+    },
+    {
+     "name": "Srpska salata",
+     "desc": "",
+     "price": 458
+    },
+    {
+     "name": "Šopska salata",
+     "desc": "",
+     "price": 478
+    },
+    {
+     "name": "Moravska salata",
+     "desc": "",
+     "price": 478
+    },
+    {
+     "name": "Salata od kuvanog krompira sa lukom",
+     "desc": "",
+     "price": 428
+    },
+    {
+     "name": "Paradajz salata sa sirom",
+     "desc": "",
+     "price": 518
+    },
+    {
+     "name": "Krastavac salata",
+     "desc": "",
+     "price": 418
+    },
+    {
+     "name": "Pečena belolučana paprika",
+     "desc": "",
+     "price": 358
+    },
+    {
+     "name": "Ljuta belolučana papričica, 1 kom.",
+     "desc": "",
+     "price": 178
+    }
+   ]
+  },
+  {
+   "slug": "decji-meni",
+   "name": "Dečji meni",
+   "items": [
+    {
+     "name": "Hrskavi pileći štapići sa pomfritom",
+     "desc": "",
+     "price": 848
+    },
+    {
+     "name": "Ćevapi, 5 kom.",
+     "desc": "",
+     "price": 848
+    },
+    {
+     "name": "Mini pljeskavica",
+     "desc": "",
+     "price": 848
+    }
+   ],
+   "note": "Uz svaku porciju dečjeg menija gratis palačinka. Dečji meni je namenjen za decu uzrasta do 14 godina."
+  },
+  {
+   "slug": "slatkisi",
+   "name": "Slatkiši",
+   "items": [
+    {
+     "name": "Palačinka sa kremom / plazmom",
+     "desc": "",
+     "price": 548
+    },
+    {
+     "name": "Palačinka sa šećerom i orasima",
+     "desc": "",
+     "price": 508
+    },
+    {
+     "name": "Palačinka sa pekmezom od šljiva",
+     "desc": "",
+     "price": 518
+    },
+    {
+     "name": "Palačinka sa cemom od kajsije",
+     "desc": "",
+     "price": 518
+    },
+    {
+     "name": "Palačinka sa makom i belom čokoladom",
+     "desc": "",
+     "price": 768
+    },
+    {
+     "name": "Čokoladni merak",
+     "desc": "",
+     "price": 548
+    },
+    {
+     "name": "Kolač od jabuke",
+     "desc": "",
+     "price": 548
+    },
+    {
+     "name": "Kolač sa makom i belom čokoladom",
+     "desc": "",
+     "price": 548
+    },
+    {
+     "name": "Baklava sa orasima",
+     "desc": "",
+     "price": 518
+    },
+    {
+     "name": "Domaća štrudla od maka",
+     "desc": "",
+     "price": 518
+    },
+    {
+     "name": "Koh",
+     "desc": "",
+     "price": 518
+    }
+   ]
+  }
+ ]
+}

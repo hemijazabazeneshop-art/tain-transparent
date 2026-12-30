@@ -1,0 +1,8 @@
+.hero-fly{height:230vh;position:relative}
+.hero-fly .hero{position:sticky;top:var(--ht,68px);height:calc(100vh - var(--ht,68px));min-height:540px}
+.hero .hero-image{overflow:hidden;background-size:cover;background-position:center;transform:none}
+.hvw{position:absolute;inset:0;will-change:transform}
+.hv{position:absolute;left:-4%;top:-4%;width:108%;height:108%;object-fit:cover;opacity:0;transition:opacity 1.3s linear}.hv.on{opacity:1}
+.hero-glow{position:absolute;inset:0;background:radial-gradient(60% 50% at 72% 28%,rgba(255,196,120,.22),transparent 70%);mix-blend-mode:screen;animation:gl 9s ease-in-out infinite alternate;pointer-events:none}
+@keyframes gl{from{opacity:.3}to{opacity:1}}
+@media(prefers-reduced-motion:reduce){.hero-fly{height:auto}.hero-fly .hero{position:relative;height:auto}.hero-glow{animation:none}}

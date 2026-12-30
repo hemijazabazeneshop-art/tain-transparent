@@ -1,0 +1,23 @@
+/* TAIN — providno zaglavlje + uklonjena "magla" na hero sekciji. Samo dodatak; ostali fajlovi nepromenjeni. */
+.hero-shade,.hero-glow{display:none!important}
+/* jedino blago potamnjenje dole levo ispod teksta, ne preko celog kadra */
+.hero-fly .hero-image::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(75% 70% at 0% 100%,rgba(18,13,9,.5),rgba(18,13,9,0) 70%)}
+.hero .hero-image{opacity:1}
+.hero .eyebrow{color:#ecd3a6;text-shadow:0 1px 14px rgba(0,0,0,.6)}
+.hero h1{text-shadow:0 2px 30px rgba(0,0,0,.5)}
+.hero h1 em{color:#f0d9ae}
+.hero p{color:#fbf7f1;text-shadow:0 1px 18px rgba(0,0,0,.65)}
+.hero .btn-ghost{background:rgba(28,20,13,.35);border-color:#efe6da}
+.hero-scroll{text-shadow:0 1px 10px rgba(0,0,0,.7);color:#f4ece2}
+/* providno zaglavlje: hero ide ispod njega */
+.header{transition:background .35s,border-color .35s}
+.header{margin-bottom:calc(var(--ht,86px) * -1)}
+.hero-fly .hero{top:0;height:100vh;height:100svh}
+.hdr-top .header:not(:has(.navlinks.show)){background:linear-gradient(180deg,rgba(18,13,9,.5),rgba(18,13,9,0));border-bottom-color:transparent;backdrop-filter:none;-webkit-backdrop-filter:none;color:#fff}
+.hdr-top .header:not(:has(.navlinks.show)) .brand-logo{filter:brightness(0) invert(1) drop-shadow(0 1px 8px rgba(0,0,0,.45))!important}
+.hdr-top .header:not(:has(.navlinks.show)) .language-dropdown summary{color:#fff;border-color:rgba(255,255,255,.6);background:rgba(20,14,9,.28)}
+.hdr-top .header:not(:has(.navlinks.show)) .lang-short{color:#ecd3a6}
+.hdr-top .header:not(:has(.navlinks.show)) .menu-toggle{color:#fff;border-color:rgba(255,255,255,.6);background:rgba(20,14,9,.28)}
+.hdr-top .header:not(:has(.navlinks.show)) .contact-pill{background:rgba(20,14,9,.35);border-color:rgba(255,255,255,.6);color:#fff}
+@media(min-width:701px){.hdr-top .header .navlinks a{color:#fff;text-shadow:0 1px 10px rgba(0,0,0,.6)}.hdr-top .header .navlinks a.active{color:#ecd3a6}}
+@media(prefers-reduced-motion:reduce){.hero-fly .hero{height:auto;min-height:100svh}}

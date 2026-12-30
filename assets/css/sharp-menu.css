@@ -1,0 +1,34 @@
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Caveat:wght@400;500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;1,400&display=swap');
+.menu-hero-sharp{padding:80px 0 62px;background:#201913;color:#f9f6eb;text-align:center}.menu-hero-sharp h1{font:italic 400 clamp(43px,7vw,77px)/1.16 'Playfair Display',Georgia,serif;color:#c9aa76;margin:10px 0 17px}.menu-hero-sharp p{max-width:540px;margin:auto;color:#e3e2d6;font-size:15px}.menu-eyebrow{color:#c6a672;letter-spacing:.25em;font-size:11px;text-transform:uppercase}.menu-readable-section{background:#fffefa;padding:36px 0 95px}.category-nav{display:flex;gap:9px;overflow-x:auto;padding:0 0 24px;margin-bottom:40px;scrollbar-width:thin}.category-nav a{flex-shrink:0;font-size:12px;padding:9px 14px;border:1px solid #e3d9c8;color:#292018;border-radius:20px;white-space:nowrap}.category-nav a:hover,.category-nav a:focus{background:#292018;color:#fff}.sharp-category{max-width:850px;margin:0 auto 64px;scroll-margin-top:105px}.sharp-category h2{font:italic 400 clamp(31px,4.5vw,48px)/1.2 'Playfair Display',Georgia,serif;color:#b69862;margin:0 0 20px;padding-bottom:17px;border-bottom:1px solid #d9c7a8}.sharp-dish{display:flex;align-items:start;justify-content:space-between;gap:20px;padding:17px 0;border-bottom:1px solid #ede6d9}.sharp-dish-content{min-width:0}.sharp-dish h3{font:600 16px/1.4 'DM Sans',Arial,sans-serif;color:#231b15;margin:0 0 5px}.sharp-dish p{font:400 12.5px/1.6 'DM Sans',Arial,sans-serif;color:#756b62;margin:0;max-width:640px}.sharp-price{font:600 14px/1.5 'DM Sans',Arial,sans-serif;color:#766043;white-space:nowrap;text-align:right;padding-top:1px}.menu-disclaimer{max-width:850px;margin:0 auto;border-left:2px solid #b69862;padding:12px 16px;color:#786d64;background:#f8f5ed;font-size:12px}@media(max-width:600px){.menu-hero-sharp{padding:55px 0 42px}.sharp-category{margin-bottom:45px}.sharp-dish{gap:12px}.sharp-dish h3{font-size:14px}.sharp-dish p{font-size:12px}.sharp-price{font-size:12px}.menu-readable-section{padding:25px 0 65px}}
+/* V14: typography carefully aligned with the print menu's hierarchy */
+@import url('https://fonts.googleapis.com/css2?family=Bad+Script&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,500&display=swap');
+.menu-hero-sharp{background:#fffefa;color:#282721;border-bottom:1px solid #ddcba5;padding:64px 0 44px}
+.menu-hero-sharp h1{font-family:'Bad Script','Cormorant Garamond',Georgia,serif;font-style:normal;font-weight:400;color:#b59b67;font-size:clamp(45px,6vw,75px);letter-spacing:0}
+.menu-hero-sharp p{color:#5c5c52;font-family:'Cormorant Garamond',Georgia,serif;font-size:18px}
+.menu-readable-section{background:#fff;padding-top:40px}
+.sharp-category{max-width:835px;margin-bottom:74px;position:relative;padding-bottom:30px}
+.sharp-category h2{font-family:'Bad Script','Cormorant Garamond',Georgia,serif;font-style:normal;font-size:clamp(32px,4.6vw,51px);font-weight:400;letter-spacing:0;color:#b6a071;border:0;margin-bottom:22px;padding:0}
+.sharp-category::after{content:'✧';position:absolute;bottom:-14px;left:0;right:0;text-align:center;color:#b6a071;font:23px Georgia,serif;background:linear-gradient(to right,transparent 0%,#d9c6a1 15%,#d9c6a1 45%,transparent 45%,transparent 55%,#d9c6a1 55%,#d9c6a1 85%,transparent 100%) center/100% 1px no-repeat}
+.sharp-dish{padding:13px 0 14px;border:0;gap:18px}
+.sharp-dish h3{font-family:'Cormorant Garamond',Georgia,serif;font-size:20px;font-weight:700;line-height:1.25;letter-spacing:.012em;color:#1e1b18;text-transform:uppercase;margin:0 0 3px}
+.sharp-dish p{font-family:'Cormorant Garamond',Georgia,serif;font-size:17px;font-style:italic;font-weight:400;line-height:1.25;color:#4e4d48;max-width:650px}
+.sharp-price{font-family:'Cormorant Garamond',Georgia,serif;font-size:20px;font-weight:700;color:#292922;line-height:1.25}
+.category-nav a{border-radius:0;background:white;border-color:#ded5c4;font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-size:16px}
+.menu-disclaimer{font-family:'Cormorant Garamond',Georgia,serif;font-size:16px}
+@media(max-width:600px){.sharp-dish h3{font-size:17px}.sharp-dish p{font-size:15px}.sharp-price{font-size:17px}.sharp-category{margin-bottom:60px}}
+
+/* V16 – formal copperplate-inspired calligraphy with Cyrillic coverage.
+   Great Vibes is the primary Google Fonts script; Caveat is a Cyrillic-capable fallback. */
+.menu-hero-sharp h1, .sharp-category h2 {
+  font-family:'Great Vibes','Caveat','Bad Script',cursive;
+  font-style:normal;font-weight:400;letter-spacing:.005em;
+  text-transform:none;color:#b19a65;
+  text-rendering:optimizeLegibility;
+  -webkit-font-smoothing:antialiased;
+  font-variant-ligatures:common-ligatures;
+}
+.menu-hero-sharp h1{font-size:clamp(50px,6.6vw,86px);line-height:1.35;}
+.sharp-category h2{font-size:clamp(41px,4.9vw,62px);line-height:1.35;margin-bottom:20px;}
+.sharp-dish h3,.sharp-dish p,.sharp-price{text-rendering:optimizeLegibility;}
+@media(max-width:600px){.sharp-category h2{font-size:44px;}}
