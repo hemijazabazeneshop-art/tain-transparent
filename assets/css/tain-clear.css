@@ -1,14 +1,20 @@
 /* TAIN — providno zaglavlje + uklonjena "magla" na hero sekciji. Samo dodatak; ostali fajlovi nepromenjeni. */
 .hero-shade,.hero-glow{display:none!important}
-/* jedino blago potamnjenje dole levo ispod teksta, ne preko celog kadra */
-.hero-fly .hero-image::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(75% 70% at 0% 100%,rgba(18,13,9,.5),rgba(18,13,9,0) 70%)}
+/* bez ikakvog potamnjenja i odsjaja iza teksta; samo uska, oštra senka za čitljivost */
 .hero .hero-image{opacity:1}
-.hero .eyebrow{color:#ecd3a6;text-shadow:0 1px 14px rgba(0,0,0,.6)}
-.hero h1{text-shadow:0 2px 30px rgba(0,0,0,.5)}
+.hero .eyebrow{color:#ecd3a6;text-shadow:0 1px 3px rgba(0,0,0,.55)}
+.hero h1{text-shadow:0 1px 4px rgba(0,0,0,.45)}
 .hero h1 em{color:#f0d9ae}
-.hero p{color:#fbf7f1;text-shadow:0 1px 18px rgba(0,0,0,.65)}
-.hero .btn-ghost{background:rgba(28,20,13,.35);border-color:#efe6da}
-.hero-scroll{text-shadow:0 1px 10px rgba(0,0,0,.7);color:#f4ece2}
+.hero p{color:#fbf7f1;text-shadow:0 1px 3px rgba(0,0,0,.6)}
+.hero-scroll{text-shadow:0 1px 3px rgba(0,0,0,.6);color:#f4ece2}
+/* dugmad: providna, tanka zlatna linija, bez ispune */
+.hero .hero-actions{gap:28px;align-items:center}
+.hero .btn,.hero .btn-ghost{background:transparent!important;border-radius:0;box-shadow:none;text-shadow:0 1px 3px rgba(0,0,0,.55);font-size:11px;letter-spacing:.24em;font-weight:600;transition:background .35s,color .35s,border-color .35s,letter-spacing .35s}
+.hero .btn{color:#f4e6c8!important;border:1px solid #d6b678!important;padding:17px 32px}
+.hero .btn:hover{background:#d6b678!important;color:#1b1510!important;text-shadow:none;transform:none}
+.hero .btn-ghost{color:#fff!important;border:0!important;border-bottom:1px solid rgba(214,182,120,.85)!important;padding:17px 2px}
+.hero .btn-ghost:hover{color:#d6b678!important;letter-spacing:.28em;border-bottom-color:#d6b678!important;transform:none}
+@media(max-width:700px){.hero .hero-actions{gap:22px}.hero .btn{padding:16px 26px}}
 /* providno zaglavlje i gornja traka, TAIN zlato, uvek providno (i pri skrolu) */
 :root{--tl:36px;--gd:#d6b678;--gd2:#ecd3a6}
 .topline{position:absolute;top:0;left:0;right:0;z-index:60;background:transparent;color:var(--gd);text-shadow:0 1px 12px rgba(0,0,0,.75)}

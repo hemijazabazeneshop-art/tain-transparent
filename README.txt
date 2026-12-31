@@ -7,3 +7,6 @@ V21: svetla paleta – krem gornja traka, zaglavlje i podnožje, blaži preliv p
 
 V22: 3D hero – skrolom se kamera kreće kroz fotografije restorana (assets/js/hero-3d.js, assets/css/hero-3d.css; CSS 3D bez biblioteka). Dodato samo na početne stranice (4 jezika); ostatak sajta je nepromenjen. Uz 'smanji kretanje' hero ostaje originalan. Za uklanjanje efekta obrišite dva taga u index.html.
 V23: tamno braon hero pozadina (umesto beža) i potpis Foxbat Studio u podnožju svih stranica (assets/css/credit.css, assets/images/foxbat-studio-logo.png; link na Instagram i telefon).
+
+V24: zaglavlje na početnoj postepeno dobija boju podnožja (#efe5d6, promenljiva --fc) dok hero izlazi sa ekrana; minimalistički hero, strelica za jezik i hamburger bez okvira na telefonu (assets/css/tain-prelaz.css, assets/js/tain-prelaz.js).
+Muzika: assets/audio/tain-ambijent.mp3 (originalna numera), dugme u zaglavlju, assets/js/tain-muzika.js.
